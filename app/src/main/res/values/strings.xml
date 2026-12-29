@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LiteGram</string>
+    <string name="cd_reload">Оновити</string>
+    <string name="cd_eco_menu">Налаштування Еко</string>
+    <string name="cd_back">Назад</string>
+    <string name="offline_title">Немає підключення</string>
+    <string name="offline_desc">Перевірте інтернет або спробуйте оновити сторінку Telegram Web.</string>
+    <string name="retry">Спробувати ще</string>
+</resources>

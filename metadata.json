@@ -1,0 +1,6 @@
+{
+  "name": "LiteGram",
+  "description": "Надлегкий клієнт Telegram Web (Web K / Web A) зі входом за номером телефону та еко-оптимізацією для слабких пристроїв",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
